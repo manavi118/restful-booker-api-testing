@@ -1,0 +1,715 @@
+{
+	"id": "5e191929-f4dc-4d81-a1f8-f5c7beb40c65",
+	"name": "Restful Booker API Testing",
+	"timestamp": "2026-12-18T16:44:35.020Z",
+	"collection_id": "57161814-83055b17-f909-4e1e-9dba-8a9075e7c734",
+	"folder_id": 0,
+	"environment_id": "57161814-24a9f229-32c9-4d67-b1e6-d81e9a793b0b",
+	"totalPass": 53,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-12-18T16:44:28.483Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "dbc10489-442d-4567-a9f8-d2d29009a6a6",
+			"name": "Check API Health",
+			"url": "https://restful-booker.herokuapp.com/ping",
+			"time": 1300,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201": true,
+				"Response body is Created": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1300
+			],
+			"allTests": [
+				{
+					"Status code is 201": true,
+					"Response body is Created": true
+				}
+			]
+		},
+		{
+			"id": "a194e923-43d9-4be1-9c1e-83d61d089540",
+			"name": "Create Authentication Token",
+			"url": "https://restful-booker.herokuapp.com/auth",
+			"time": 260,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response is in JSON format": true,
+				"Authentication token is generated": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is in JSON format": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Authentication token is generated": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				260
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response is in JSON format": true,
+					"Authentication token is generated": true
+				}
+			]
+		},
+		{
+			"id": "7d472b75-1622-4ef7-bbee-7fcc4dab4c99",
+			"name": "Create Booking - Valid Data",
+			"url": "https://restful-booker.herokuapp.com/booking",
+			"time": 264,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response is in JSON format": true,
+				"Booking ID is generated": true,
+				"Booking details match the request": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is in JSON format": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Booking ID is generated": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Booking details match the request": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				264
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response is in JSON format": true,
+					"Booking ID is generated": true,
+					"Booking details match the request": true
+				}
+			]
+		},
+		{
+			"id": "ac1c1ecd-c143-45ff-93a8-01ea04868dbc",
+			"name": "Get All Bookings",
+			"url": "https://restful-booker.herokuapp.com/booking",
+			"time": 549,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response is in JSON format": true,
+				"Response contains an array of bookings": true,
+				"All booking IDs are valid": true,
+				"Newly created booking exists in the list": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is in JSON format": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response contains an array of bookings": {
+					"pass": 1,
+					"fail": 0
+				},
+				"All booking IDs are valid": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Newly created booking exists in the list": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				549
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response is in JSON format": true,
+					"Response contains an array of bookings": true,
+					"All booking IDs are valid": true,
+					"Newly created booking exists in the list": true
+				}
+			]
+		},
+		{
+			"id": "57fe0d62-0bf3-4f1b-8309-000d086aa7bc",
+			"name": "Get Booking by ID",
+			"url": "https://restful-booker.herokuapp.com/booking/1907",
+			"time": 258,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response is in JSON format": true,
+				"Guest name is correct": true,
+				"Price and deposit status are correct": true,
+				"Booking dates are correct": true,
+				"Additional needs are correct": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is in JSON format": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Guest name is correct": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Price and deposit status are correct": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Booking dates are correct": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Additional needs are correct": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				258
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response is in JSON format": true,
+					"Guest name is correct": true,
+					"Price and deposit status are correct": true,
+					"Booking dates are correct": true,
+					"Additional needs are correct": true
+				}
+			]
+		},
+		{
+			"id": "099cb5bc-2882-4885-a436-3df5fb7b21a9",
+			"name": "Update Booking - Full Update",
+			"url": "https://restful-booker.herokuapp.com/booking/1907",
+			"time": 281,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response is in JSON format": true,
+				"Updated booking details match the request": true,
+				"Total price is updated correctly": true,
+				"Deposit status is updated correctly": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is in JSON format": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Updated booking details match the request": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Total price is updated correctly": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Deposit status is updated correctly": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				281
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response is in JSON format": true,
+					"Updated booking details match the request": true,
+					"Total price is updated correctly": true,
+					"Deposit status is updated correctly": true
+				}
+			]
+		},
+		{
+			"id": "153369a6-7877-4b0c-9d56-c8fc63a94977",
+			"name": "Update Booking - Partial Update",
+			"url": "https://restful-booker.herokuapp.com/booking/1907",
+			"time": 267,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response is in JSON format": true,
+				"Total price is updated correctly": true,
+				"Additional needs are updated correctly": true,
+				"Guest name remains unchanged": true,
+				"Deposit status remains unchanged": true,
+				"Booking dates remain unchanged": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is in JSON format": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Total price is updated correctly": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Additional needs are updated correctly": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Guest name remains unchanged": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Deposit status remains unchanged": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Booking dates remain unchanged": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				267
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response is in JSON format": true,
+					"Total price is updated correctly": true,
+					"Additional needs are updated correctly": true,
+					"Guest name remains unchanged": true,
+					"Deposit status remains unchanged": true,
+					"Booking dates remain unchanged": true
+				}
+			]
+		},
+		{
+			"id": "3af2192f-ee3e-4e43-80a3-c0347506573c",
+			"name": "Authentication - Invalid Credentials",
+			"url": "https://restful-booker.herokuapp.com/auth",
+			"time": 295,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response is in JSON format": true,
+				"Invalid credentials are rejected": true,
+				"Authentication token is not generated": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is in JSON format": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Invalid credentials are rejected": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Authentication token is not generated": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				295
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response is in JSON format": true,
+					"Invalid credentials are rejected": true,
+					"Authentication token is not generated": true
+				}
+			]
+		},
+		{
+			"id": "9e73a348-2521-4996-9ad3-f076160214a0",
+			"name": "Get Booking - Non-existent ID",
+			"url": "https://restful-booker.herokuapp.com/booking/999999999",
+			"time": 246,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status code is 404": true,
+				"Non-existent booking is not found": true
+			},
+			"testPassFailCounts": {
+				"Status code is 404": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Non-existent booking is not found": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				246
+			],
+			"allTests": [
+				{
+					"Status code is 404": true,
+					"Non-existent booking is not found": true
+				}
+			]
+		},
+		{
+			"id": "30614250-fab8-47bf-98d2-d30a097f0e2e",
+			"name": "Create Booking - Missing Required Fields",
+			"url": "https://restful-booker.herokuapp.com/booking",
+			"time": 271,
+			"responseCode": {
+				"code": 500,
+				"name": "Internal Server Error"
+			},
+			"tests": {
+				"Status code is 500": true,
+				"Response body is Internal Server Error": true
+			},
+			"testPassFailCounts": {
+				"Status code is 500": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is Internal Server Error": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				271
+			],
+			"allTests": [
+				{
+					"Status code is 500": true,
+					"Response body is Internal Server Error": true
+				}
+			]
+		},
+		{
+			"id": "8e95368b-5962-4aa4-8f2e-60c57e544835",
+			"name": "Update Booking - Invalid Token",
+			"url": "https://restful-booker.herokuapp.com/booking/1907",
+			"time": 269,
+			"responseCode": {
+				"code": 403,
+				"name": "Forbidden"
+			},
+			"tests": {
+				"Status code is 403": true,
+				"Unauthorised update is rejected": true
+			},
+			"testPassFailCounts": {
+				"Status code is 403": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Unauthorised update is rejected": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				269
+			],
+			"allTests": [
+				{
+					"Status code is 403": true,
+					"Unauthorised update is rejected": true
+				}
+			]
+		},
+		{
+			"id": "f92e69bf-036f-49a5-aa5e-1e41d50d748b",
+			"name": "Delete Booking - Invalid Token",
+			"url": "https://restful-booker.herokuapp.com/booking/1907",
+			"time": 253,
+			"responseCode": {
+				"code": 403,
+				"name": "Forbidden"
+			},
+			"tests": {
+				"Status code is 403": true,
+				"Unauthorised deletion is rejected": true
+			},
+			"testPassFailCounts": {
+				"Status code is 403": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Unauthorised deletion is rejected": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				253
+			],
+			"allTests": [
+				{
+					"Status code is 403": true,
+					"Unauthorised deletion is rejected": true
+				}
+			]
+		},
+		{
+			"id": "66020506-680e-4679-bb13-e37cd6323a32",
+			"name": "Verify Booking After Unauthorised Requests",
+			"url": "https://restful-booker.herokuapp.com/booking/1907",
+			"time": 257,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response is in JSON format": true,
+				"Booking still exists": true,
+				"Deposit status remains unchanged": true,
+				"Booking dates remain unchanged": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response is in JSON format": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Booking still exists": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Deposit status remains unchanged": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Booking dates remain unchanged": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				257
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response is in JSON format": true,
+					"Booking still exists": true,
+					"Deposit status remains unchanged": true,
+					"Booking dates remain unchanged": true
+				}
+			]
+		},
+		{
+			"id": "dea448be-eb44-4c6a-8b5e-156857705bbd",
+			"name": "Delete Booking - Valid ID",
+			"url": "https://restful-booker.herokuapp.com/booking/1907",
+			"time": 262,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status code is 201": true,
+				"Response body is Created": true
+			},
+			"testPassFailCounts": {
+				"Status code is 201": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is Created": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				262
+			],
+			"allTests": [
+				{
+					"Status code is 201": true,
+					"Response body is Created": true
+				}
+			]
+		},
+		{
+			"id": "a3a27809-3118-47c9-8a3d-7da5cb80c02b",
+			"name": "Verify Deleted Booking",
+			"url": "https://restful-booker.herokuapp.com/booking/1907",
+			"time": 247,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status code is 404": true,
+				"Response body is Not Found": true
+			},
+			"testPassFailCounts": {
+				"Status code is 404": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is Not Found": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				247
+			],
+			"allTests": [
+				{
+					"Status code is 404": true,
+					"Response body is Not Found": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 5279,
+	"collection": {
+		"requests": [
+			{
+				"id": "dbc10489-442d-4567-a9f8-d2d29009a6a6",
+				"method": "GET"
+			},
+			{
+				"id": "a194e923-43d9-4be1-9c1e-83d61d089540",
+				"method": "POST"
+			},
+			{
+				"id": "7d472b75-1622-4ef7-bbee-7fcc4dab4c99",
+				"method": "POST"
+			},
+			{
+				"id": "ac1c1ecd-c143-45ff-93a8-01ea04868dbc",
+				"method": "GET"
+			},
+			{
+				"id": "57fe0d62-0bf3-4f1b-8309-000d086aa7bc",
+				"method": "GET"
+			},
+			{
+				"id": "099cb5bc-2882-4885-a436-3df5fb7b21a9",
+				"method": "PUT"
+			},
+			{
+				"id": "153369a6-7877-4b0c-9d56-c8fc63a94977",
+				"method": "PATCH"
+			},
+			{
+				"id": "3af2192f-ee3e-4e43-80a3-c0347506573c",
+				"method": "POST"
+			},
+			{
+				"id": "9e73a348-2521-4996-9ad3-f076160214a0",
+				"method": "GET"
+			},
+			{
+				"id": "30614250-fab8-47bf-98d2-d30a097f0e2e",
+				"method": "POST"
+			},
+			{
+				"id": "8e95368b-5962-4aa4-8f2e-60c57e544835",
+				"method": "PUT"
+			},
+			{
+				"id": "f92e69bf-036f-49a5-aa5e-1e41d50d748b",
+				"method": "DELETE"
+			},
+			{
+				"id": "66020506-680e-4679-bb13-e37cd6323a32",
+				"method": "GET"
+			},
+			{
+				"id": "dea448be-eb44-4c6a-8b5e-156857705bbd",
+				"method": "DELETE"
+			},
+			{
+				"id": "a3a27809-3118-47c9-8a3d-7da5cb80c02b",
+				"method": "GET"
+			}
+		]
+	}
+}
